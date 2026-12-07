@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="RemoteControlLab/RemoteControlLab.vcxproj" Id="1f1ff508-d270-4ba0-97bf-14320086b67a" />
+</Solution>
